@@ -1,31 +1,46 @@
 # Machine Tool Health Assessment
 
-Author: Arman Mozaffary  
-Programme: EngD Student  
-Institution: The University of Sheffield  
-Module: MAC4112 Data Science and Coding Project
+**Author:** Arman Mozaffary  
+**Programme:** EngD  
+**Institution:** The University of Sheffield  
+**Module:** MAC4112 Data Science and Coding Project  
 
-## About this project
+## Project purpose
 
-This project uses sensor data to investigate the health of a machine tool and a machining process. The source dataset contains vibration, power, spindle, and machine-position signals collected during controlled machine-tool experiments.
+This project uses machine-tool sensor data to investigate machine and process health. The source dataset contains vibration, power, spindle and machine-position signals collected during controlled experiments.
 
-The main aim is to check whether useful statistical features can be extracted from the raw signals and used to identify different machine or process conditions. The machining dataset is the main focus of the defect analysis. Its conditions are baseline machining, misalignment, surface cracks, and tool wear.
+The main objective is to extract statistical features from the raw sensor signals and use them to identify different machine or process conditions. The machining dataset is the main focus of the defect analysis and contains four conditions:
 
-This repository contains the Python code, documentation, tests, selected sample outputs, and plotting workflow used in the project.
+- baseline machining;
+- misalignment;
+- surface cracks;
+- tool wear.
+
+The repository contains the Python source code, documentation, tests, selected output examples and report figures used in the project.
 
 ## Public repository
-
-The public GitHub repository is:
 
 ```text
 https://github.com/Arman-Sheffield/machine-tool-health-assessment
 ```
 
-## Important note about the data
+## Source dataset
 
-The raw MATLAB `.mat` files are not included in this repository. The assessment requires the code to be stored on GitHub, not the raw data.
+The dataset is available from The University of Sheffield Research Data Repository:
 
-The raw data should be stored locally using a structure such as:
+**Dominguez Caballero, J.A., Moore, J. and Stammers, J. (2023), _Sensor signals for machine tool and process health assessment_.**
+
+DOI:
+
+```text
+https://doi.org/10.15131/shef.data.24125715.v1
+```
+
+## Data storage
+
+The raw MATLAB `.mat` files are not stored in this repository. They must be downloaded from the published dataset and stored locally.
+
+Recommended local folder structure:
 
 ```text
 Data Science_Data/
@@ -35,12 +50,12 @@ Data Science_Data/
 └── spindle12000/
 ```
 
-The full generated feature tables are also kept outside GitHub because they can be recreated by running the extraction script.
+The full generated feature tables and complete analysis-output folders are also kept outside GitHub because they can be recreated by running the software.
 
-## Project workflow
+## Workflow
 
 ```text
-raw MATLAB .mat files stored locally
+Raw MATLAB files stored locally
         ↓
 extract_all_features.py
         ↓
@@ -50,11 +65,11 @@ check_extracted_dataset.py
         ↓
 analyse_features.py
         ↓
-classification results
+Classification results
         ↓
 create_plots.py
         ↓
-report figures and explanation files
+Report figures and supporting files
 ```
 
 ## Repository structure
@@ -74,48 +89,94 @@ machine-tool-health-assessment/
 │   ├── README_check_extracted_dataset.md
 │   └── README_create_plots.md
 ├── tests/
-│   └── test_project_code.py
+│   ├── test_project_code.py
+│   └── test_project_paths.py
 ├── figures/
-│   └── README.md
+│   ├── README.md
+│   └── report figures
 └── sample_outputs/
     ├── validation_summary.txt
+    ├── test_result.txt
     ├── model_summary_by_group.csv
     ├── machining_classification_metrics.csv
     ├── machining_confusion_matrix.csv
     └── machining_feature_importance.csv
 ```
 
+## Software design
+
+The code is divided into separate scripts so that each stage has a clear responsibility:
+
+- `extract_all_features.py` reads the MATLAB files and extracts statistical features;
+- `check_extracted_dataset.py` validates the extracted CSV files;
+- `analyse_features.py` trains and evaluates the Random Forest models;
+- `create_plots.py` creates report figures from the extracted features and model outputs.
+
+Common operations are organised into functions with consistent names and documentation.
+
+The plotting workflow also contains a `ProjectPaths` class. This class stores and validates the feature-data, analysis-output and figure-output folders. Keeping the folder configuration in one class reduces repeated path-handling code and makes the plotting software easier to configure and test.
+
 ## Installation
+
+Python 3.13 was used during the final validation.
 
 Install the required packages with:
 
 ```bash
-pip install -r requirements.txt
+python -m pip install -r requirements.txt
 ```
 
-The main packages are `h5py`, `numpy`, `pandas`, `scipy`, `scikit-learn`, `matplotlib`, and `pytest`.
+The required packages are:
 
-## 1. Extracting the features
+```text
+h5py
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+pytest
+```
 
-To process all four local dataset groups:
+## Command-line interfaces
+
+The main scripts provide command-line interfaces, so the user can select input folders, output folders and dataset groups without editing the source code.
+
+Display the available options with:
+
+```bash
+python extract_all_features.py --help
+python analyse_features.py --help
+python create_plots.py --help
+```
+
+## 1. Extracting statistical features
+
+Process all available dataset groups:
 
 ```bash
 python extract_all_features.py
 ```
 
-To process only the machining group:
+Process only the machining dataset:
 
 ```bash
 python extract_all_features.py --groups machining
 ```
 
-To choose the local data folder manually:
+Process selected groups:
 
 ```bash
-python extract_all_features.py --data-dir "C:/Users/MAP25AM/Desktop/Data Science/Data Science_Data"
+python extract_all_features.py --groups machining spindle5000
 ```
 
-The main outputs are:
+Choose the local data and output folders:
+
+```bash
+python extract_all_features.py   --data-dir "C:/Users/MAP25AM/Desktop/Data Science/Data Science_Data"   --output-dir "C:/Users/MAP25AM/Desktop/Data Science/extraction_outputs"
+```
+
+Main outputs:
 
 ```text
 all_features.csv
@@ -126,9 +187,27 @@ spindle5000/spindle5000_features.csv
 spindle12000/spindle12000_features.csv
 ```
 
-## 2. Checking the extracted dataset
+The extraction script calculates features including:
 
-After extraction, run:
+```text
+mean
+standard deviation
+minimum
+maximum
+root mean square
+kurtosis
+skewness
+peak-to-peak range
+crest factor
+shape factor
+impulse factor
+energy
+sample count
+```
+
+## 2. Validating the extracted dataset
+
+Run:
 
 ```bash
 python check_extracted_dataset.py
@@ -139,54 +218,66 @@ The completed validation check confirmed:
 ```text
 7593 rows in all_features.csv
 15 rows in dataset_overview.csv
-all four dataset groups
-all four machining conditions
-260 feature columns
+4 dataset groups
+4 machining conditions
+260 extracted feature columns
 ```
 
-## 3. Running the analysis
+## 3. Running the machine-learning analysis
 
 Run the analysis using the combined feature file:
 
 ```bash
-python analyse_features.py --features-file "C:/Users/MAP25AM/Desktop/Data Science/Data Science_Data/all_features.csv"
+python analyse_features.py   --features-file "C:/Users/MAP25AM/Desktop/Data Science/Data Science_Data/all_features.csv"   --output-dir "C:/Users/MAP25AM/Desktop/Data Science/analysis_outputs"
 ```
 
-The analysis produces classification metrics, confusion matrices, feature-importance tables, and a model summary.
+Analyse only the machining group:
 
-## 4. Creating the figures
+```bash
+python analyse_features.py   --features-file "C:/Users/MAP25AM/Desktop/Data Science/Data Science_Data/all_features.csv"   --output-dir "C:/Users/MAP25AM/Desktop/Data Science/analysis_outputs"   --groups machining
+```
 
-`create_plots.py` reads the extracted feature CSV files and analysis-result CSV files. It does not require the large raw MATLAB files.
+The analysis creates:
+
+```text
+classification metrics
+confusion matrices
+feature-importance tables
+model summary by dataset group
+```
+
+A fixed random seed and stratified train-test split are used to support repeatability.
+
+## 4. Creating report figures
+
+`create_plots.py` reads the extracted feature CSV files and analysis-result CSV files. It does not read the original MATLAB files.
 
 Example:
 
 ```bash
-python create_plots.py \
-  --features-dir "C:/Users/MAP25AM/Desktop/Data Science/Data Science_Data" \
-  --analysis-dir "C:/Users/MAP25AM/Desktop/Data Science/analysis_outputs" \
-  --output-dir "figures"
+python create_plots.py   --features-dir "C:/Users/MAP25AM/Desktop/Data Science/Data Science_Data"   --analysis-dir "C:/Users/MAP25AM/Desktop/Data Science/analysis_outputs"   --output-dir "figures"
 ```
 
-On Windows PowerShell, the command can be written on one line:
+Windows PowerShell example:
 
 ```powershell
 & "C:\Program Files\Python313\python.exe" "create_plots.py" --features-dir "C:\Users\MAP25AM\Desktop\Data Science\Data Science_Data" --analysis-dir "C:\Users\MAP25AM\Desktop\Data Science\analysis_outputs" --output-dir "figures"
 ```
 
-The plotting script can create:
+The plotting script creates:
 
-- dataset-size charts,
-- machining class-distribution charts,
-- missing-value charts,
-- a PCA plot,
-- important-feature box plots,
-- a correlation heatmap,
-- a Random Forest feature-importance chart,
-- a confusion matrix,
-- an accuracy comparison,
-- and a simplified feature-profile heatmap.
+- dataset-size charts;
+- machining class-distribution charts;
+- missing-value charts;
+- a principal component analysis plot;
+- important-feature box plots;
+- a feature-correlation heatmap;
+- a Random Forest feature-importance chart;
+- a confusion matrix;
+- an accuracy comparison;
+- a machining feature-profile heatmap.
 
-The plotting script also creates:
+It also creates:
 
 ```text
 plot_manifest.csv
@@ -194,72 +285,69 @@ feature_name_guide.csv
 figure_explanations.txt
 ```
 
-These files explain which figures were created and translate technical feature names into simpler wording.
+The original feature names are retained for calculations. Descriptive reporting labels are used on the figures to improve readability without changing the underlying data.
 
-## Simple figure labels
+## Random Forest model
 
-The CSV feature columns use technical names such as:
+Random Forest was selected because the extracted dataset is tabular, contains many numerical features and may include nonlinear relationships.
 
-```text
-PlateLFAccX_rms
-PowerWatts_kurtosis
-SpindleX_mean
-```
+The method can:
 
-The plotting script keeps those original column names for the calculations, but uses simpler labels on the figures, such as:
+- classify multiple machine and process conditions;
+- handle many input features;
+- model nonlinear relationships;
+- provide feature-importance values.
 
-```text
-X-direction plate vibration - Overall signal strength
-Power - Sharp peak level
-X-direction spindle vibration - Average value
-```
+The results must be interpreted carefully because the data was collected under controlled experimental conditions. High accuracy in this dataset does not guarantee the same performance in an industrial production environment.
 
-This makes the figures easier to understand without changing the underlying data.
+## Testing and validation
 
-## Selected figures in GitHub
-
-Selected report figures can be copied into the `figures` folder. The strongest figures to include are:
-
-```text
-dataset rows by group
-machining class distribution
-machining PCA
-one or two feature box plots
-feature importance
-confusion matrix
-model accuracy by group
-```
-
-The raw data and full generated CSV datasets should still remain outside GitHub.
-
-## Why Random Forest was used
-
-Random Forest was used because the extracted data is tabular. Each row represents a signal segment, and each numerical column represents a calculated feature.
-
-It can model nonlinear relationships, work with many input features, and provide feature-importance values. The feature-importance results help show which sensor measurements were most useful for separating the conditions.
-
-The results should still be interpreted carefully because the dataset was collected under controlled experimental conditions.
-
-## Testing
-
-Run the tests with:
+Run all tests from the repository root:
 
 ```bash
-pytest
+python -m pytest
 ```
 
-The tests use small known examples and do not require the large `.mat` files. They check feature calculation, condition-name extraction, command-line parsing, model-input selection, and the simpler plotting labels.
+The final test run produced:
+
+```text
+10 passed
+```
+
+The tests cover:
+
+- statistical feature calculations;
+- condition-name extraction;
+- command-line argument parsing;
+- model-input selection;
+- plotting-label conversion;
+- `ProjectPaths` path resolution;
+- creation of the figure-output folder.
+
+The tests use small known examples and do not require the full raw dataset.
+
+## Reproducibility
+
+The workflow is repeatable because:
+
+- raw data locations are supplied through command-line arguments;
+- dataset groups can be selected without editing the code;
+- output folders are configurable;
+- validation checks confirm the expected dataset structure;
+- model settings use a fixed random seed;
+- tests verify important software behaviour;
+- generated results can be recreated from the original published dataset.
 
 ## Documentation
 
-Detailed explanations are stored in the `docs` folder:
+Detailed script documentation is stored in the `docs` folder:
 
-- `README_extract_all_features.md`
-- `README_check_extracted_dataset.md`
-- `README_create_plots.md`
+- `README_extract_all_features.md`;
+- `README_check_extracted_dataset.md`;
+- `README_create_plots.md`.
 
 ## Licence
 
-The code is shared under the MIT Licence.
+This software is released under the **MIT Licence**. See the `LICENSE` file in the repository.
 
-The licence applies to the code in this repository. The original dataset remains the work of its original authors and should be accessed from the original published source.
+The licence applies to the code in this repository. It does not change the ownership or licence conditions of the original dataset, which must be obtained from its published source.
