@@ -40,6 +40,7 @@ clear labels suitable for a professional engineering report.
 """
 
 from pathlib import Path
+from dataclasses import dataclass
 import argparse
 import re
 
@@ -52,6 +53,57 @@ from sklearn.preprocessing import StandardScaler
 
 
 DEFAULT_GROUPS = ["linear", "machining", "spindle5000", "spindle12000"]
+
+
+@dataclass(frozen=True)
+class ProjectPaths:
+    """
+    Store the main folders used by the plotting workflow.
+
+    Keeping these paths in one class avoids repeating folder-handling code
+    throughout the script. It also makes the program easier to configure and
+    test.
+
+    Attributes:
+        features_dir:
+            Folder containing the extracted feature CSV files.
+
+        analysis_dir:
+            Folder containing the model results created by analyse_features.py.
+
+        output_dir:
+            Folder where figures and supporting files will be saved.
+    """
+
+    features_dir: Path
+    analysis_dir: Path
+    output_dir: Path
+
+    @classmethod
+    def from_arguments(cls, features_dir, analysis_dir, output_dir):
+        """
+        Create a ProjectPaths object from command-line values.
+
+        All paths are converted to absolute paths so the script behaves
+        consistently even when VS Code opens the terminal in another folder.
+        """
+        return cls(
+            features_dir=Path(features_dir).expanduser().resolve(),
+            analysis_dir=Path(analysis_dir).expanduser().resolve(),
+            output_dir=Path(output_dir).expanduser().resolve(),
+        )
+
+    def prepare_output_folder(self):
+        """Create the output folder when it does not already exist."""
+        self.output_dir.mkdir(parents=True, exist_ok=True)
+
+    def describe(self):
+        """Return the folder locations in a clear form for terminal output."""
+        return (
+            f"Features folder: {self.features_dir}\n"
+            f"Analysis folder: {self.analysis_dir}\n"
+            f"Figure output folder: {self.output_dir}"
+        )
 
 METADATA_COLUMNS = {
     "group_type",
@@ -1014,14 +1066,18 @@ def main():
     """Create all available figures and save a manifest."""
     args = build_parser().parse_args()
 
-    features_dir = args.features_dir.resolve()
-    analysis_dir = args.analysis_dir.resolve()
-    output_dir = args.output_dir.resolve()
-    output_dir.mkdir(parents=True, exist_ok=True)
+    paths = ProjectPaths.from_arguments(
+        features_dir=args.features_dir,
+        analysis_dir=args.analysis_dir,
+        output_dir=args.output_dir,
+    )
+    paths.prepare_output_folder()
 
-    print(f"Features folder: {features_dir}")
-    print(f"Analysis folder: {analysis_dir}")
-    print(f"Figure output folder: {output_dir}")
+    features_dir = paths.features_dir
+    analysis_dir = paths.analysis_dir
+    output_dir = paths.output_dir
+
+    print(paths.describe())
 
     manifest = []
 
