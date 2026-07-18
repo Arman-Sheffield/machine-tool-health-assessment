@@ -1,0 +1,8 @@
+group_type,test_accuracy,class_or_average,precision,recall,f1-score,support
+machining,1.0,baseline,1.0,1.0,1.0,126.0
+machining,1.0,misalignment,1.0,1.0,1.0,250.0
+machining,1.0,surface_cracks,1.0,1.0,1.0,126.0
+machining,1.0,tool_wear,1.0,1.0,1.0,126.0
+machining,1.0,accuracy,1.0,1.0,1.0,1.0
+machining,1.0,macro avg,1.0,1.0,1.0,628.0
+machining,1.0,weighted avg,1.0,1.0,1.0,628.0

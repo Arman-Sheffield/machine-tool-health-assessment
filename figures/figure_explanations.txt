@@ -1,0 +1,54 @@
+GUIDE TO THE FIGURES
+==================================
+
+Figure 01 - Extracted rows by dataset group
+This shows how many rows were available in each processed dataset group.
+It gives a quick summary of the size of the data used in the project.
+
+Figure 02 - Machining class distribution
+This shows how many machining segments belong to baseline, misalignment,
+surface cracks, and tool wear. It helps identify class imbalance.
+
+Figure 03 - Missing values
+This shows the percentage of missing feature values in each dataset group.
+It supports the explanation of data cleaning and median imputation.
+
+Figure 04 - PCA view
+PCA reduces the large number of feature columns to two summary directions.
+Each point is one machining segment. Points that form separate groups suggest
+that the conditions have different feature patterns.
+
+Feature box plots
+Each box plot compares one measurement across the four machining conditions.
+The line in the box is the median. The box shows the middle part of the data.
+Clear differences between boxes suggest the feature may help identify a fault.
+
+Feature correlation
+This shows which measurements change together. A value near 1 means two
+measurements generally rise and fall together. A value near 0 means there is
+little clear relationship. Correlation does not prove cause.
+
+Feature importance
+This shows which measurements the Random Forest model used most. A longer bar
+means the model relied more on that feature. Importance does not prove that the
+feature caused the machining condition.
+
+Confusion matrix
+Rows are the actual machining conditions. Columns are the predicted conditions.
+Values on the main diagonal are correct predictions. Values away from the
+diagonal are mistakes.
+
+Model accuracy
+This compares the percentage of correct test predictions for each dataset
+group. Very high accuracy on controlled data should not be treated as a
+guarantee of the same result in production.
+
+Machining feature profile
+This compares the condition averages using one common standardised scale.
+
+    0        = close to the overall average
+    positive = above the overall average
+    negative = below the overall average
+
+The numbers are not the original vibration or power units. Standardisation is
+used only so measurements with different units can be compared in one heatmap.

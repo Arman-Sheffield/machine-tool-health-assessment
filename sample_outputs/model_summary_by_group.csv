@@ -1,0 +1,5 @@
+group_type,rows,n_classes,n_features,holdout_accuracy
+linear,1500,3,180,1.0
+machining,2093,4,137,1.0
+spindle5000,2000,4,195,1.0
+spindle12000,2000,4,187,1.0

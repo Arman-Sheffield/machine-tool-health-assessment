@@ -1,0 +1,5 @@
+actual_condition,baseline,misalignment,surface_cracks,tool_wear
+baseline,126,0,0,0
+misalignment,0,250,0,0
+surface_cracks,0,0,126,0
+tool_wear,0,0,0,126

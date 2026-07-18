@@ -1,0 +1,11 @@
+Extraction validation result
+
+The extracted dataset check confirmed:
+
+Rows in all_features.csv: 7593
+Rows in dataset_overview.csv: 15
+Dataset groups found: linear, machining, spindle5000, spindle12000
+Machining conditions found: baseline, misalignment, surface_cracks, tool_wear
+Number of feature columns: 260
+
+The raw MATLAB .mat files and the full extracted feature tables are not included in this repository.

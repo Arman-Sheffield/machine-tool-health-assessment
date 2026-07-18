@@ -1,0 +1,144 @@
+original_feature_name,display_label,sensor,measurement,plain_english_meaning
+PlateLFAccX_crest_factor,X-direction plate vibration - Largest peak compared with normal level,X-direction plate vibration,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for x-direction plate vibration.
+PlateLFAccX_energy,X-direction plate vibration - Signal energy,X-direction plate vibration,Signal energy,This measures the overall activity in the signal for x-direction plate vibration.
+PlateLFAccX_impulse_factor,X-direction plate vibration - Sudden impact strength,X-direction plate vibration,Sudden impact strength,This measures how strong sudden impacts are for x-direction plate vibration.
+PlateLFAccX_kurtosis,X-direction plate vibration - Sharp peak level,X-direction plate vibration,Sharp peak level,This measures whether the signal contains unusually sharp peaks for x-direction plate vibration.
+PlateLFAccX_max,X-direction plate vibration - Highest value,X-direction plate vibration,Highest value,This measures the highest recorded value for x-direction plate vibration.
+PlateLFAccX_mean,X-direction plate vibration - Average value,X-direction plate vibration,Average value,This measures the average recorded level for x-direction plate vibration.
+PlateLFAccX_min,X-direction plate vibration - Lowest value,X-direction plate vibration,Lowest value,This measures the lowest recorded value for x-direction plate vibration.
+PlateLFAccX_peak_to_peak,X-direction plate vibration - Full signal range,X-direction plate vibration,Full signal range,This measures the distance between the lowest and highest values for x-direction plate vibration.
+PlateLFAccX_rms,X-direction plate vibration - Overall signal strength,X-direction plate vibration,Overall signal strength,This measures the overall strength of the signal for x-direction plate vibration.
+PlateLFAccX_sample_count,X-direction plate vibration - Number of samples,X-direction plate vibration,Number of samples,This measures the number of valid signal samples used for x-direction plate vibration.
+PlateLFAccX_shape_factor,X-direction plate vibration - Signal shape,X-direction plate vibration,Signal shape,This measures the general shape of the signal compared with its average level for x-direction plate vibration.
+PlateLFAccX_skewness,X-direction plate vibration - Signal imbalance,X-direction plate vibration,Signal imbalance,This measures whether the signal values are uneven toward one side for x-direction plate vibration.
+PlateLFAccX_std,X-direction plate vibration - Amount of variation,X-direction plate vibration,Amount of variation,This measures how much the signal changes around its average for x-direction plate vibration.
+PlateLFAccY_crest_factor,Y-direction plate vibration - Largest peak compared with normal level,Y-direction plate vibration,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for y-direction plate vibration.
+PlateLFAccY_energy,Y-direction plate vibration - Signal energy,Y-direction plate vibration,Signal energy,This measures the overall activity in the signal for y-direction plate vibration.
+PlateLFAccY_impulse_factor,Y-direction plate vibration - Sudden impact strength,Y-direction plate vibration,Sudden impact strength,This measures how strong sudden impacts are for y-direction plate vibration.
+PlateLFAccY_kurtosis,Y-direction plate vibration - Sharp peak level,Y-direction plate vibration,Sharp peak level,This measures whether the signal contains unusually sharp peaks for y-direction plate vibration.
+PlateLFAccY_max,Y-direction plate vibration - Highest value,Y-direction plate vibration,Highest value,This measures the highest recorded value for y-direction plate vibration.
+PlateLFAccY_mean,Y-direction plate vibration - Average value,Y-direction plate vibration,Average value,This measures the average recorded level for y-direction plate vibration.
+PlateLFAccY_min,Y-direction plate vibration - Lowest value,Y-direction plate vibration,Lowest value,This measures the lowest recorded value for y-direction plate vibration.
+PlateLFAccY_peak_to_peak,Y-direction plate vibration - Full signal range,Y-direction plate vibration,Full signal range,This measures the distance between the lowest and highest values for y-direction plate vibration.
+PlateLFAccY_rms,Y-direction plate vibration - Overall signal strength,Y-direction plate vibration,Overall signal strength,This measures the overall strength of the signal for y-direction plate vibration.
+PlateLFAccY_sample_count,Y-direction plate vibration - Number of samples,Y-direction plate vibration,Number of samples,This measures the number of valid signal samples used for y-direction plate vibration.
+PlateLFAccY_shape_factor,Y-direction plate vibration - Signal shape,Y-direction plate vibration,Signal shape,This measures the general shape of the signal compared with its average level for y-direction plate vibration.
+PlateLFAccY_skewness,Y-direction plate vibration - Signal imbalance,Y-direction plate vibration,Signal imbalance,This measures whether the signal values are uneven toward one side for y-direction plate vibration.
+PlateLFAccY_std,Y-direction plate vibration - Amount of variation,Y-direction plate vibration,Amount of variation,This measures how much the signal changes around its average for y-direction plate vibration.
+PlateLFAccZ_crest_factor,Z-direction plate vibration - Largest peak compared with normal level,Z-direction plate vibration,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for z-direction plate vibration.
+PlateLFAccZ_energy,Z-direction plate vibration - Signal energy,Z-direction plate vibration,Signal energy,This measures the overall activity in the signal for z-direction plate vibration.
+PlateLFAccZ_impulse_factor,Z-direction plate vibration - Sudden impact strength,Z-direction plate vibration,Sudden impact strength,This measures how strong sudden impacts are for z-direction plate vibration.
+PlateLFAccZ_kurtosis,Z-direction plate vibration - Sharp peak level,Z-direction plate vibration,Sharp peak level,This measures whether the signal contains unusually sharp peaks for z-direction plate vibration.
+PlateLFAccZ_max,Z-direction plate vibration - Highest value,Z-direction plate vibration,Highest value,This measures the highest recorded value for z-direction plate vibration.
+PlateLFAccZ_mean,Z-direction plate vibration - Average value,Z-direction plate vibration,Average value,This measures the average recorded level for z-direction plate vibration.
+PlateLFAccZ_min,Z-direction plate vibration - Lowest value,Z-direction plate vibration,Lowest value,This measures the lowest recorded value for z-direction plate vibration.
+PlateLFAccZ_peak_to_peak,Z-direction plate vibration - Full signal range,Z-direction plate vibration,Full signal range,This measures the distance between the lowest and highest values for z-direction plate vibration.
+PlateLFAccZ_rms,Z-direction plate vibration - Overall signal strength,Z-direction plate vibration,Overall signal strength,This measures the overall strength of the signal for z-direction plate vibration.
+PlateLFAccZ_sample_count,Z-direction plate vibration - Number of samples,Z-direction plate vibration,Number of samples,This measures the number of valid signal samples used for z-direction plate vibration.
+PlateLFAccZ_shape_factor,Z-direction plate vibration - Signal shape,Z-direction plate vibration,Signal shape,This measures the general shape of the signal compared with its average level for z-direction plate vibration.
+PlateLFAccZ_skewness,Z-direction plate vibration - Signal imbalance,Z-direction plate vibration,Signal imbalance,This measures whether the signal values are uneven toward one side for z-direction plate vibration.
+PlateLFAccZ_std,Z-direction plate vibration - Amount of variation,Z-direction plate vibration,Amount of variation,This measures how much the signal changes around its average for z-direction plate vibration.
+PowerWatts_crest_factor,Power - Largest peak compared with normal level,Power,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for power.
+PowerWatts_energy,Power - Signal energy,Power,Signal energy,This measures the overall activity in the signal for power.
+PowerWatts_impulse_factor,Power - Sudden impact strength,Power,Sudden impact strength,This measures how strong sudden impacts are for power.
+PowerWatts_kurtosis,Power - Sharp peak level,Power,Sharp peak level,This measures whether the signal contains unusually sharp peaks for power.
+PowerWatts_max,Power - Highest value,Power,Highest value,This measures the highest recorded value for power.
+PowerWatts_mean,Power - Average value,Power,Average value,This measures the average recorded level for power.
+PowerWatts_min,Power - Lowest value,Power,Lowest value,This measures the lowest recorded value for power.
+PowerWatts_peak_to_peak,Power - Full signal range,Power,Full signal range,This measures the distance between the lowest and highest values for power.
+PowerWatts_rms,Power - Overall signal strength,Power,Overall signal strength,This measures the overall strength of the signal for power.
+PowerWatts_sample_count,Power - Number of samples,Power,Number of samples,This measures the number of valid signal samples used for power.
+PowerWatts_shape_factor,Power - Signal shape,Power,Signal shape,This measures the general shape of the signal compared with its average level for power.
+PowerWatts_skewness,Power - Signal imbalance,Power,Signal imbalance,This measures whether the signal values are uneven toward one side for power.
+PowerWatts_std,Power - Amount of variation,Power,Amount of variation,This measures how much the signal changes around its average for power.
+SpindleLoad_crest_factor,Spindle load - Largest peak compared with normal level,Spindle load,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for spindle load.
+SpindleLoad_energy,Spindle load - Signal energy,Spindle load,Signal energy,This measures the overall activity in the signal for spindle load.
+SpindleLoad_impulse_factor,Spindle load - Sudden impact strength,Spindle load,Sudden impact strength,This measures how strong sudden impacts are for spindle load.
+SpindleLoad_kurtosis,Spindle load - Sharp peak level,Spindle load,Sharp peak level,This measures whether the signal contains unusually sharp peaks for spindle load.
+SpindleLoad_max,Spindle load - Highest value,Spindle load,Highest value,This measures the highest recorded value for spindle load.
+SpindleLoad_mean,Spindle load - Average value,Spindle load,Average value,This measures the average recorded level for spindle load.
+SpindleLoad_min,Spindle load - Lowest value,Spindle load,Lowest value,This measures the lowest recorded value for spindle load.
+SpindleLoad_peak_to_peak,Spindle load - Full signal range,Spindle load,Full signal range,This measures the distance between the lowest and highest values for spindle load.
+SpindleLoad_rms,Spindle load - Overall signal strength,Spindle load,Overall signal strength,This measures the overall strength of the signal for spindle load.
+SpindleLoad_sample_count,Spindle load - Number of samples,Spindle load,Number of samples,This measures the number of valid signal samples used for spindle load.
+SpindleLoad_shape_factor,Spindle load - Signal shape,Spindle load,Signal shape,This measures the general shape of the signal compared with its average level for spindle load.
+SpindleLoad_skewness,Spindle load - Signal imbalance,Spindle load,Signal imbalance,This measures whether the signal values are uneven toward one side for spindle load.
+SpindleLoad_std,Spindle load - Amount of variation,Spindle load,Amount of variation,This measures how much the signal changes around its average for spindle load.
+SpindleX_crest_factor,X-direction spindle vibration - Largest peak compared with normal level,X-direction spindle vibration,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for x-direction spindle vibration.
+SpindleX_energy,X-direction spindle vibration - Signal energy,X-direction spindle vibration,Signal energy,This measures the overall activity in the signal for x-direction spindle vibration.
+SpindleX_impulse_factor,X-direction spindle vibration - Sudden impact strength,X-direction spindle vibration,Sudden impact strength,This measures how strong sudden impacts are for x-direction spindle vibration.
+SpindleX_kurtosis,X-direction spindle vibration - Sharp peak level,X-direction spindle vibration,Sharp peak level,This measures whether the signal contains unusually sharp peaks for x-direction spindle vibration.
+SpindleX_max,X-direction spindle vibration - Highest value,X-direction spindle vibration,Highest value,This measures the highest recorded value for x-direction spindle vibration.
+SpindleX_mean,X-direction spindle vibration - Average value,X-direction spindle vibration,Average value,This measures the average recorded level for x-direction spindle vibration.
+SpindleX_min,X-direction spindle vibration - Lowest value,X-direction spindle vibration,Lowest value,This measures the lowest recorded value for x-direction spindle vibration.
+SpindleX_peak_to_peak,X-direction spindle vibration - Full signal range,X-direction spindle vibration,Full signal range,This measures the distance between the lowest and highest values for x-direction spindle vibration.
+SpindleX_rms,X-direction spindle vibration - Overall signal strength,X-direction spindle vibration,Overall signal strength,This measures the overall strength of the signal for x-direction spindle vibration.
+SpindleX_sample_count,X-direction spindle vibration - Number of samples,X-direction spindle vibration,Number of samples,This measures the number of valid signal samples used for x-direction spindle vibration.
+SpindleX_shape_factor,X-direction spindle vibration - Signal shape,X-direction spindle vibration,Signal shape,This measures the general shape of the signal compared with its average level for x-direction spindle vibration.
+SpindleX_skewness,X-direction spindle vibration - Signal imbalance,X-direction spindle vibration,Signal imbalance,This measures whether the signal values are uneven toward one side for x-direction spindle vibration.
+SpindleX_std,X-direction spindle vibration - Amount of variation,X-direction spindle vibration,Amount of variation,This measures how much the signal changes around its average for x-direction spindle vibration.
+SpindleY_crest_factor,Y-direction spindle vibration - Largest peak compared with normal level,Y-direction spindle vibration,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for y-direction spindle vibration.
+SpindleY_energy,Y-direction spindle vibration - Signal energy,Y-direction spindle vibration,Signal energy,This measures the overall activity in the signal for y-direction spindle vibration.
+SpindleY_impulse_factor,Y-direction spindle vibration - Sudden impact strength,Y-direction spindle vibration,Sudden impact strength,This measures how strong sudden impacts are for y-direction spindle vibration.
+SpindleY_kurtosis,Y-direction spindle vibration - Sharp peak level,Y-direction spindle vibration,Sharp peak level,This measures whether the signal contains unusually sharp peaks for y-direction spindle vibration.
+SpindleY_max,Y-direction spindle vibration - Highest value,Y-direction spindle vibration,Highest value,This measures the highest recorded value for y-direction spindle vibration.
+SpindleY_mean,Y-direction spindle vibration - Average value,Y-direction spindle vibration,Average value,This measures the average recorded level for y-direction spindle vibration.
+SpindleY_min,Y-direction spindle vibration - Lowest value,Y-direction spindle vibration,Lowest value,This measures the lowest recorded value for y-direction spindle vibration.
+SpindleY_peak_to_peak,Y-direction spindle vibration - Full signal range,Y-direction spindle vibration,Full signal range,This measures the distance between the lowest and highest values for y-direction spindle vibration.
+SpindleY_rms,Y-direction spindle vibration - Overall signal strength,Y-direction spindle vibration,Overall signal strength,This measures the overall strength of the signal for y-direction spindle vibration.
+SpindleY_sample_count,Y-direction spindle vibration - Number of samples,Y-direction spindle vibration,Number of samples,This measures the number of valid signal samples used for y-direction spindle vibration.
+SpindleY_shape_factor,Y-direction spindle vibration - Signal shape,Y-direction spindle vibration,Signal shape,This measures the general shape of the signal compared with its average level for y-direction spindle vibration.
+SpindleY_skewness,Y-direction spindle vibration - Signal imbalance,Y-direction spindle vibration,Signal imbalance,This measures whether the signal values are uneven toward one side for y-direction spindle vibration.
+SpindleY_std,Y-direction spindle vibration - Amount of variation,Y-direction spindle vibration,Amount of variation,This measures how much the signal changes around its average for y-direction spindle vibration.
+SpindleZ_crest_factor,Z-direction spindle vibration - Largest peak compared with normal level,Z-direction spindle vibration,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for z-direction spindle vibration.
+SpindleZ_energy,Z-direction spindle vibration - Signal energy,Z-direction spindle vibration,Signal energy,This measures the overall activity in the signal for z-direction spindle vibration.
+SpindleZ_impulse_factor,Z-direction spindle vibration - Sudden impact strength,Z-direction spindle vibration,Sudden impact strength,This measures how strong sudden impacts are for z-direction spindle vibration.
+SpindleZ_kurtosis,Z-direction spindle vibration - Sharp peak level,Z-direction spindle vibration,Sharp peak level,This measures whether the signal contains unusually sharp peaks for z-direction spindle vibration.
+SpindleZ_max,Z-direction spindle vibration - Highest value,Z-direction spindle vibration,Highest value,This measures the highest recorded value for z-direction spindle vibration.
+SpindleZ_mean,Z-direction spindle vibration - Average value,Z-direction spindle vibration,Average value,This measures the average recorded level for z-direction spindle vibration.
+SpindleZ_min,Z-direction spindle vibration - Lowest value,Z-direction spindle vibration,Lowest value,This measures the lowest recorded value for z-direction spindle vibration.
+SpindleZ_peak_to_peak,Z-direction spindle vibration - Full signal range,Z-direction spindle vibration,Full signal range,This measures the distance between the lowest and highest values for z-direction spindle vibration.
+SpindleZ_rms,Z-direction spindle vibration - Overall signal strength,Z-direction spindle vibration,Overall signal strength,This measures the overall strength of the signal for z-direction spindle vibration.
+SpindleZ_sample_count,Z-direction spindle vibration - Number of samples,Z-direction spindle vibration,Number of samples,This measures the number of valid signal samples used for z-direction spindle vibration.
+SpindleZ_shape_factor,Z-direction spindle vibration - Signal shape,Z-direction spindle vibration,Signal shape,This measures the general shape of the signal compared with its average level for z-direction spindle vibration.
+SpindleZ_skewness,Z-direction spindle vibration - Signal imbalance,Z-direction spindle vibration,Signal imbalance,This measures whether the signal values are uneven toward one side for z-direction spindle vibration.
+SpindleZ_std,Z-direction spindle vibration - Amount of variation,Z-direction spindle vibration,Amount of variation,This measures how much the signal changes around its average for z-direction spindle vibration.
+Xpos_crest_factor,X-axis position - Largest peak compared with normal level,X-axis position,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for x-axis position.
+Xpos_energy,X-axis position - Signal energy,X-axis position,Signal energy,This measures the overall activity in the signal for x-axis position.
+Xpos_impulse_factor,X-axis position - Sudden impact strength,X-axis position,Sudden impact strength,This measures how strong sudden impacts are for x-axis position.
+Xpos_kurtosis,X-axis position - Sharp peak level,X-axis position,Sharp peak level,This measures whether the signal contains unusually sharp peaks for x-axis position.
+Xpos_max,X-axis position - Highest value,X-axis position,Highest value,This measures the highest recorded value for x-axis position.
+Xpos_mean,X-axis position - Average value,X-axis position,Average value,This measures the average recorded level for x-axis position.
+Xpos_min,X-axis position - Lowest value,X-axis position,Lowest value,This measures the lowest recorded value for x-axis position.
+Xpos_peak_to_peak,X-axis position - Full signal range,X-axis position,Full signal range,This measures the distance between the lowest and highest values for x-axis position.
+Xpos_rms,X-axis position - Overall signal strength,X-axis position,Overall signal strength,This measures the overall strength of the signal for x-axis position.
+Xpos_sample_count,X-axis position - Number of samples,X-axis position,Number of samples,This measures the number of valid signal samples used for x-axis position.
+Xpos_shape_factor,X-axis position - Signal shape,X-axis position,Signal shape,This measures the general shape of the signal compared with its average level for x-axis position.
+Xpos_skewness,X-axis position - Signal imbalance,X-axis position,Signal imbalance,This measures whether the signal values are uneven toward one side for x-axis position.
+Xpos_std,X-axis position - Amount of variation,X-axis position,Amount of variation,This measures how much the signal changes around its average for x-axis position.
+Ypos_crest_factor,Y-axis position - Largest peak compared with normal level,Y-axis position,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for y-axis position.
+Ypos_energy,Y-axis position - Signal energy,Y-axis position,Signal energy,This measures the overall activity in the signal for y-axis position.
+Ypos_impulse_factor,Y-axis position - Sudden impact strength,Y-axis position,Sudden impact strength,This measures how strong sudden impacts are for y-axis position.
+Ypos_kurtosis,Y-axis position - Sharp peak level,Y-axis position,Sharp peak level,This measures whether the signal contains unusually sharp peaks for y-axis position.
+Ypos_max,Y-axis position - Highest value,Y-axis position,Highest value,This measures the highest recorded value for y-axis position.
+Ypos_mean,Y-axis position - Average value,Y-axis position,Average value,This measures the average recorded level for y-axis position.
+Ypos_min,Y-axis position - Lowest value,Y-axis position,Lowest value,This measures the lowest recorded value for y-axis position.
+Ypos_peak_to_peak,Y-axis position - Full signal range,Y-axis position,Full signal range,This measures the distance between the lowest and highest values for y-axis position.
+Ypos_rms,Y-axis position - Overall signal strength,Y-axis position,Overall signal strength,This measures the overall strength of the signal for y-axis position.
+Ypos_sample_count,Y-axis position - Number of samples,Y-axis position,Number of samples,This measures the number of valid signal samples used for y-axis position.
+Ypos_shape_factor,Y-axis position - Signal shape,Y-axis position,Signal shape,This measures the general shape of the signal compared with its average level for y-axis position.
+Ypos_skewness,Y-axis position - Signal imbalance,Y-axis position,Signal imbalance,This measures whether the signal values are uneven toward one side for y-axis position.
+Ypos_std,Y-axis position - Amount of variation,Y-axis position,Amount of variation,This measures how much the signal changes around its average for y-axis position.
+Zpos_crest_factor,Z-axis position - Largest peak compared with normal level,Z-axis position,Largest peak compared with normal level,This measures how large the strongest peak is compared with the normal signal level for z-axis position.
+Zpos_energy,Z-axis position - Signal energy,Z-axis position,Signal energy,This measures the overall activity in the signal for z-axis position.
+Zpos_impulse_factor,Z-axis position - Sudden impact strength,Z-axis position,Sudden impact strength,This measures how strong sudden impacts are for z-axis position.
+Zpos_kurtosis,Z-axis position - Sharp peak level,Z-axis position,Sharp peak level,This measures whether the signal contains unusually sharp peaks for z-axis position.
+Zpos_max,Z-axis position - Highest value,Z-axis position,Highest value,This measures the highest recorded value for z-axis position.
+Zpos_mean,Z-axis position - Average value,Z-axis position,Average value,This measures the average recorded level for z-axis position.
+Zpos_min,Z-axis position - Lowest value,Z-axis position,Lowest value,This measures the lowest recorded value for z-axis position.
+Zpos_peak_to_peak,Z-axis position - Full signal range,Z-axis position,Full signal range,This measures the distance between the lowest and highest values for z-axis position.
+Zpos_rms,Z-axis position - Overall signal strength,Z-axis position,Overall signal strength,This measures the overall strength of the signal for z-axis position.
+Zpos_sample_count,Z-axis position - Number of samples,Z-axis position,Number of samples,This measures the number of valid signal samples used for z-axis position.
+Zpos_shape_factor,Z-axis position - Signal shape,Z-axis position,Signal shape,This measures the general shape of the signal compared with its average level for z-axis position.
+Zpos_skewness,Z-axis position - Signal imbalance,Z-axis position,Signal imbalance,This measures whether the signal values are uneven toward one side for z-axis position.
+Zpos_std,Z-axis position - Amount of variation,Z-axis position,Amount of variation,This measures how much the signal changes around its average for z-axis position.
